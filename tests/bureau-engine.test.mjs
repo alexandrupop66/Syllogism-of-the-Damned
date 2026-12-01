@@ -35,3 +35,22 @@ test('logic trace and statuses derive from facts, not move count',()=>{
  const b=evaluate(2,['VISITOR','WITNESS','CLERK','ESCAPEE']);
  assert.equal(a.goal,true);assert.equal(b.goal,true);assert.ok(a.trace.some(t=>t.source==='C'));
 });
+
+test('ruleValid is true for all 24 puzzle 2 configurations (no VOID can be shown there)',()=>{
+  for(const p of allPermutations(CLASSES_2))assert.equal(evaluate(2,p).ruleValid,true,p.join(','));
+});
+test('ruleValid is false in puzzle 1 exactly when R1 is CLERK',()=>{
+  for(const p of allPermutations(CLASSES_1))assert.equal(evaluate(1,p).ruleValid,p[0]!=='CLERK',p.join(','));
+});
+test('void puzzle 1 forms derive nothing beyond the record fact',()=>{
+  for(const p of allPermutations(CLASSES_1).filter(p=>p[0]==='CLERK')){
+    const v=evaluate(1,p);
+    assert.deepEqual(v.facts,['APPLICANT']);assert.equal(v.outcome,'UNSUPPORTED');assert.equal(v.goal,false);
+  }
+});
+test('click-click swap (selectSlot) yields the same state as swapSlots, with history',()=>{
+  const viaClicks=selectSlot(selectSlot(initialState(2),0,),3);
+  const viaSwap=swapSlots(initialState(2),0,3);
+  assert.deepEqual(viaClicks.slots,viaSwap.slots);assert.deepEqual(viaClicks.history,viaSwap.history);assert.equal(viaClicks.moves,viaSwap.moves);
+  assert.equal(viaClicks.history.length,1);
+});

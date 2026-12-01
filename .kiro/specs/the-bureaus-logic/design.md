@@ -9,3 +9,5 @@ Technical model: `src/bureau-engine.mjs` is the sole deductive and gate authorit
 Proof-oriented demo: first 6 s show DETAINED and exact cause; click tokens to swap once; ledger changes and door indicates PROVEN; click Submit to open physically. Second scene begins DETAINED; swap ESCAPEE with VISITOR, then CLERK with WITNESS to reach AUTHORISED. Show a contradictory route separately only if helpful, with undo still available.
 
 Known gap: source v0.3 is a different paper-shattering one-word game. This v0.4 is a substantial rework on a new branch. Original v0.3 files remain intact and are not overwritten in history.
+
+Status note (01/12/2026): on desktop windows shorter than 768 px the page scrolls vertically with the controls pinned to the bottom, so no control is hidden or covered. 1366×768, 1024×768 and 1366×800 do not scroll.

@@ -1,6 +1,8 @@
 # The Bureau's Logic v0.4 — acceptance contract
 
-Status: working local draft, not Kiro-executed or submitted. Branch target: `feature/syllogism-bureaus-logic-v0.4`. The prior v0.3 branch and `main` must remain unchanged.
+Status (01/12/2026): frozen build accepted after Kiro-assisted refinement on `feature/syllogism-kiro-v0.4`. Not yet committed, deployed or submitted. The prior v0.3 branch and `main` must remain unchanged.
+
+Original status (10/11/2026): working local draft, not Kiro-executed or submitted. Branch target: `feature/syllogism-bureaus-logic-v0.4`.
 
 ## Gameplay
 1. Two related cases; same fictional subject Avery; no external data, login, AI runtime, server, or tracking.
@@ -20,7 +22,14 @@ Status: working local draft, not Kiro-executed or submitted. Branch target: `fea
 - Puzzle 1: 6 permutations = DETAINED 2, UNSUPPORTED 3, CONTRADICTION 0, GOAL 1; minimum distance 1 swap. Its one-goal count depends on the visible R1 staff limitation.
 - Puzzle 2: 24 permutations = DETAINED 10, UNSUPPORTED 10, CONTRADICTION 2, GOAL 2; minimum distance 2 swaps, an alternative solution exists.
 
-## Blocking acceptance issues
+## Blocking acceptance issues (status 01/12/2026)
+- Open: reconcile the Puzzle 1 restriction with the original full specification.
+- Done: real browser navigation, keyboard, emulated mobile viewport (touch emulation) and reduced-motion testing in headless Chrome via the CDP harness, plus successful manual validation of the main gameplay workflow in desktop Chrome on 01/12/2026.
+- Open: real-pointer drag-and-drop verification (exercised with synthetic events only) and physical mobile device testing.
+- Done: actual Kiro execution and visual checks (see README and QA report).
+- Open: release packaging, deployment and final submission evidence.
+
+## Blocking acceptance issues (original, 10/11/2026)
 - Reconcile Puzzle 1 restriction with the original full specification rather than misrepresenting it as proven historical scope.
 - Test real URL and browser navigation, keyboard, drag, mobile and reduced motion in Kiro's actual implementation environment; this workspace browser harness uses DOM injection because local navigation is prohibited.
 - Actual Kiro execution, release packaging, visually checked target fidelity and final submission evidence remain outstanding.

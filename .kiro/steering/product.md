@@ -9,3 +9,4 @@
 - UX: plain en-GB, readable classification tokens, keyboard focus, reduced-motion, nearby feedback, desktop screen fit with no document scroll at 1366×768 and 1024×768. The goal is learnable without numbered spoilers.
 - `src/bureau-engine.mjs` is the sole authority. CSS transforms and UI cannot grant release.
 - Current source originated outside Kiro. `.kiro` files are **not** authentic Kiro execution evidence. Record actual changes performed in Kiro accurately; do not invent them.
+- Update 01/12/2026: the v0.4 base originated outside Kiro (last pre-Kiro commit 10/11/2026). From 26/11/2026 it was refined in the Kiro IDE on `feature/syllogism-kiro-v0.4`; see README and QA report. `.kiro` files alone remain no evidence of Kiro execution.

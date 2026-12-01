@@ -1,3 +1,5 @@
+> **Historical (10/11/2026), superseded by `README.md`.** Kept unchanged for the record; its provenance statements describe the pre-Kiro draft.
+
 # Syllogism of the Damned v0.4 — Bureau's Logic
 
 This is a local implementation candidate intended for `feature/syllogism-bureaus-logic-v0.4`, originating from the v0.3 branch. The original v0.3 files, tests and architecture remain separate; this version introduces a new engine and UI modules.

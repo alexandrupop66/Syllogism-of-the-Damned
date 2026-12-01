@@ -45,6 +45,7 @@
         <div class="room-ceiling" aria-hidden="true"></div>
         <div class="door-frame">
           <div class="door-halo" aria-hidden="true"></div>
+          <div class="door-lamp" id="doorLamp" aria-hidden="true"><i></i><i></i></div>
           <div class="door" id="door">
             <div class="door-emblem" aria-hidden="true">▤</div>
             <div class="door-inner-border" aria-hidden="true"></div>
@@ -65,17 +66,17 @@
         <div id="traySlot" class="tray-slot"></div>
         <p>Choose any two stamps to swap.</p>
       </div>
-      <article class="ledger paper" aria-live="polite" aria-atomic="true">
+      <article class="ledger paper">
         <header class="ledger-heading"><h2 id="ledgerHeading">DEDUCTION LEDGER <small>CASE: AVERY</small></h2><span id="ledgerTrace">TRACE NO. T-001</span></header>
         <div class="ledger-content">
           <div class="ledger-steps" id="ledgerSteps"></div>
-          <div class="ledger-verdict"><span class="verdict-label">CURRENT FINDING</span><strong id="ledgerVerdict">AVERY IS DETAINED.</strong><p id="ledgerExplanation">The rule establishes detention.</p></div>
+          <div class="ledger-verdict"><span class="verdict-label">CURRENT FINDING</span><strong id="ledgerVerdict">AVERY IS DETAINED.</strong><p id="ledgerExplanation">The rule establishes detention.</p><p class="ledger-delta" id="ledgerDelta"></p></div>
         </div>
       </article>
     </section>
     <footer class="control-bar">
       <div class="control-buttons"><button type="button" id="undoButton" class="utility-button">↶ UNDO</button><button type="button" id="resetButton" class="utility-button">↺ RESET CASE</button></div>
-      <p class="feedback" id="feedback" aria-live="polite" role="status">Select a word, then select another to swap them.</p>
+      <p class="feedback" id="feedback" data-tone="neutral" role="status">Select a word, then select another to swap them.</p>
       <div class="control-right"><span class="move-count" id="moves">0 MOVES</span><button type="button" class="next-button" id="nextButton" hidden>NEXT CASE →</button><button type="button" class="next-button" id="replayButton" hidden>REPLAY →</button></div>
     </footer>
   </main>
